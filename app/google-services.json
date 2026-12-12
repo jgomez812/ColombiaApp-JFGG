@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "777158110100",
+    "project_id": "colombiaapp-jfgg",
+    "storage_bucket": "colombiaapp-jfgg.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:777158110100:android:dda8bcd643dd83c70bfd81",
+        "android_client_info": {
+          "package_name": "me.juangomez.colombiaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCuTh1x-DW4ZYHsx5lQy2eGoBoyHiMA-qg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
